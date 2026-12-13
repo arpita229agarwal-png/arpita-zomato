@@ -1,0 +1,18 @@
+# Versions the test suite last passed with (pip freeze, 2026-12-13).
+# The Docker image installs with `-c constraints.txt` so builds are repeatable.
+# To upgrade: install newer versions locally, run pytest, then update these pins.
+datasets==5.2.0
+fastapi==0.168.0
+groq==1.7.0
+httpx==0.29.0
+huggingface_hub==2.7.0
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pydantic_core==2.50.5
+RapidFuzz==3.14.7
+starlette==1.10.0
+streamlit==1.68.0
+uvicorn==0.56.0

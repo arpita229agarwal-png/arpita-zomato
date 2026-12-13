@@ -1,0 +1,4464 @@
+{
+ "started_at": "2026-12-13T18:24:53",
+ "label": "baseline, free tier",
+ "config": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.2,
+  "reasoning_effort": "low",
+  "candidate_k": 25,
+  "prompt_sha256": "c18fe6406729",
+  "dataset_built_at": "2026-12-13T08:25:56+00:00",
+  "cases": 29,
+  "repeat": 1,
+  "prices_per_m": [
+   0.33,
+   0.71
+  ]
+ },
+ "metrics": {
+  "runs": 29,
+  "llm_runs_expected": 26,
+  "llm_success_rate": 1.0,
+  "grounding_rate": 0.971,
+  "explanation_case_pass_rate": 0.577,
+  "explanations_checked": 101,
+  "mentions_preference_rate": 1.0,
+  "contradiction_free_rate": 0.98,
+  "unsupported_claim_free_rate": 0.881,
+  "addresses_extras_rate": 0.786,
+  "summary_ok_rate": 1.0,
+  "soft_preference_lift_rate": 1.0,
+  "behaviour_failures": [],
+  "latency_p50_ms": 2247,
+  "latency_p95_ms": 4258,
+  "prompt_tokens_avg": 3509,
+  "completion_tokens_avg": 680,
+  "prompt_tokens_total": 91235,
+  "completion_tokens_total": 17674,
+  "cost_usd": 0.042656,
+  "gates": {
+   "grounding_100": false,
+   "explanations_90": false,
+   "behaviour": true,
+   "latency_p95_8s": true,
+   "llm_answered_all": true
+  },
+  "passed": false
+ },
+ "results": [
+  {
+   "id": "happy_koramangala_italian",
+   "covers": [
+    "P5-01"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2689,
+   "llm_latency_ms": 2423,
+   "prompt_tokens": 2600,
+   "completion_tokens": 807,
+   "candidates": 13,
+   "relaxations": [],
+   "notes": [],
+   "summary": "Chianti and ECHOES lead with the highest 4.7★ ratings, but Chianti edges ahead thanks to its larger vote count. Dyu Art Cafe, Sixth Avenue, and Simon Says round out the top five, all delivering strong 4.5★ scores while staying comfortably within your medium budget.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_05c4a3b6c03b",
+     "name": "Chianti",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Chianti is a casual‑dining Italian spot right in Koramangala 5th Block, priced at the top of your medium budget and boasting a 4.7★ rating with the most votes among the options.",
+     "match_highlights": [
+      "Italian",
+      "4.7★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_0bbd28775e8b",
+     "name": "ECHOES Koramangala",
+     "rating": 4.7,
+     "cost_for_two": 750,
+     "cuisines": [
+      "Chinese",
+      "American",
+      "Continental",
+      "Italian",
+      "North Indian"
+     ],
+     "rest_type": "Cafe, Casual Dining",
+     "explanation": "ECHOES offers a solid Italian menu alongside other cuisines, stays well within your budget at ₹750 for two, and has a strong 4.7★ rating with many reviews.",
+     "match_highlights": [
+      "Italian",
+      "4.7★",
+      "₹750 for two",
+      "Cafe, Casual Dining"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_1b287950fed0",
+     "name": "Dyu Art Cafe",
+     "rating": 4.5,
+     "cost_for_two": 800,
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Fast Food"
+     ],
+     "rest_type": "Cafe",
+     "explanation": "Dyu Art Cafe is a cafe‑style venue that serves Italian dishes, fits comfortably in your price range (₹800 for two) and carries a 4.5★ rating backed by 3,854 votes.",
+     "match_highlights": [
+      "Italian",
+      "4.5★",
+      "₹800 for two",
+      "Cafe"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_f9c5bf76a72b",
+     "name": "Sixth Avenue Cafe And Patisserie",
+     "rating": 4.5,
+     "cost_for_two": 600,
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Desserts"
+     ],
+     "rest_type": "Cafe, Dessert Parlor",
+     "explanation": "Sixth Avenue Cafe And Patisserie provides a focused Italian menu at ₹600 for two, with a 4.5★ rating, making it a great value choice within your budget.",
+     "match_highlights": [
+      "Italian",
+      "4.5★",
+      "₹600 for two",
+      "Cafe, Dessert Parlor"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_c09c058fcf7c",
+     "name": "Simon Says Brew Works",
+     "rating": 4.5,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Continental",
+      "American",
+      "Italian",
+      "Modern Indian",
+      "Pizza",
+      "Burger"
+     ],
+     "rest_type": "Microbrewery, Casual Dining",
+     "explanation": "Simon Says Brew Works blends Italian fare with a microbrewery vibe, priced at ₹1,400 for two and holding a solid 4.5★ rating, suitable if you enjoy a casual dining setting with table booking.",
+     "match_highlights": [
+      "Italian",
+      "4.5★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_05c4a3b6c03b",
+     "name": "Chianti",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_0bbd28775e8b",
+     "name": "ECHOES Koramangala",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_1b287950fed0",
+     "name": "Dyu Art Cafe",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f9c5bf76a72b",
+     "name": "Sixth Avenue Cafe And Patisserie",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_c09c058fcf7c",
+     "name": "Simon Says Brew Works",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "city_wide_korean",
+   "covers": [
+    "P5-01"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "note": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2247,
+   "llm_latency_ms": 2228,
+   "prompt_tokens": 3283,
+   "completion_tokens": 531,
+   "candidates": 19,
+   "relaxations": [],
+   "notes": [
+    "Showing restaurants from all over Bangalore."
+   ],
+   "summary": null,
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_af4e820189d9",
+     "name": "MISU",
+     "rating": 4.5,
+     "cost_for_two": 1700,
+     "cuisines": [
+      "Asian",
+      "Japanese",
+      "Korean",
+      "Indonesian",
+      "Malaysian",
+      "Singaporean"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "MISU offers a strong Korean menu alongside other Asian flavors, meets your rating minimum with a 4.5★ score, and is popular with 1,260 votes, making it a reliable choice for Korean cravings in Bangalore.",
+     "match_highlights": [
+      "Korean",
+      "4.5★",
+      "₹1,700 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_60e40fe20a34",
+     "name": "OKI",
+     "rating": 4.5,
+     "cost_for_two": 1200,
+     "cuisines": [
+      "Asian",
+      "European",
+      "Italian",
+      "Korean",
+      "Malaysian",
+      "Thai",
+      "Vietnamese",
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "OKI also serves Korean dishes, holds a 4.5★ rating and provides online ordering and table booking, though it has fewer votes than MISU, it still ranks highly for quality and convenience.",
+     "match_highlights": [
+      "Korean",
+      "4.5★",
+      "₹1,200 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_295d0d61bd41",
+     "name": "Shizusan Shophouse & Bar",
+     "rating": 4.4,
+     "cost_for_two": 1800,
+     "cuisines": [
+      "Asian",
+      "Japanese",
+      "Vietnamese",
+      "Korean",
+      "Chinese",
+      "Thai"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "Shizusan Shophouse & Bar features Korean cuisine with a solid 4.4★ rating and the highest vote count among the 4.4‑star options, offering both delivery and table booking for flexible dining.",
+     "match_highlights": [
+      "Korean",
+      "4.4★",
+      "₹1,800 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_af4e820189d9",
+     "name": "MISU",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_60e40fe20a34",
+     "name": "OKI",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_295d0d61bd41",
+     "name": "Shizusan Shophouse & Bar",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "budget_low_indiranagar",
+   "covers": [
+    "P5-02"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 3608,
+   "llm_latency_ms": 3591,
+   "prompt_tokens": 3937,
+   "completion_tokens": 796,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top choices are all dessert‑focused spots that comfortably fit your low‑budget range, with Milano leading thanks to its exceptional 4.9★ rating. Corner House and Natural follow closely, offering similar sweet menus and high ratings, while Apsara provides the best price and Chai Days adds a tea‑cafe twist with a solid rating.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_0acc4b2512e8",
+     "name": "Milano Ice Cream",
+     "rating": 4.9,
+     "cost_for_two": 400,
+     "cuisines": [
+      "Ice Cream",
+      "Desserts"
+     ],
+     "rest_type": "Dessert Parlor",
+     "explanation": "Milano Ice Cream offers a wide range of desserts well within your ₹0‑₹500 budget and boasts a stellar 4.9★ rating, making it the top pick for a sweet treat in Indiranagar.",
+     "match_highlights": [
+      "Desserts",
+      "4.9★",
+      "₹400 for two",
+      "Dessert Parlor"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_2d50e32f24e4",
+     "name": "Corner House Ice Cream",
+     "rating": 4.7,
+     "cost_for_two": 400,
+     "cuisines": [
+      "Ice Cream",
+      "Desserts"
+     ],
+     "rest_type": "Dessert Parlor",
+     "explanation": "Corner House Ice Cream also fits your budget and delivers a high 4.7★ rating, with the added convenience of online ordering if you prefer delivery.",
+     "match_highlights": [
+      "Ice Cream",
+      "4.7★",
+      "₹400 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_8bd9e145111a",
+     "name": "Natural Ice Cream",
+     "rating": 4.6,
+     "cost_for_two": 200,
+     "cuisines": [
+      "Ice Cream",
+      "Beverages"
+     ],
+     "rest_type": "Dessert Parlor",
+     "explanation": "Natural Ice Cream is another budget‑friendly option at ₹200 for two, rated 4.6★, perfect for a quick dessert stop in Indiranagar.",
+     "match_highlights": [
+      "Ice Cream",
+      "4.6★",
+      "₹200 for two",
+      "Dessert Parlor"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_d3782462e84c",
+     "name": "Apsara Ice Cream",
+     "rating": 4.6,
+     "cost_for_two": 200,
+     "cuisines": [
+      "Ice Cream",
+      "Desserts"
+     ],
+     "rest_type": "Dessert Parlor",
+     "explanation": "Apsara Ice Cream matches your price range at ₹200 for two and carries a solid 4.6★ rating, offering a variety of ice‑cream flavors.",
+     "match_highlights": [
+      "Desserts",
+      "4.6★",
+      "₹200 for two",
+      "Dessert Parlor"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_186cb8a726ad",
+     "name": "Chai Days",
+     "rating": 4.5,
+     "cost_for_two": 200,
+     "cuisines": [
+      "Cafe",
+      "Tea",
+      "Beverages",
+      "Fast Food"
+     ],
+     "rest_type": "Cafe",
+     "explanation": "Chai Days is slightly different as a cafe, but it stays within the ₹200 budget and has a strong 4.5★ rating, ideal if you also enjoy tea and light bites.",
+     "match_highlights": [
+      "Cafe",
+      "4.5★",
+      "₹200 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_0acc4b2512e8",
+     "name": "Milano Ice Cream",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_2d50e32f24e4",
+     "name": "Corner House Ice Cream",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_8bd9e145111a",
+     "name": "Natural Ice Cream",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_d3782462e84c",
+     "name": "Apsara Ice Cream",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_186cb8a726ad",
+     "name": "Chai Days",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "budget_medium_indiranagar",
+   "covers": [
+    "P5-02"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Tipsy Bull - The Bar Exchange: rating 4.7 quoted, data says 4.6, mentions \"burmese\" cuisine, data lists chinese, continental, north indian, mexican"
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2155,
+   "llm_latency_ms": 2139,
+   "prompt_tokens": 4021,
+   "completion_tokens": 728,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": null,
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_d4248a82fe8d",
+     "name": "Santé Spa Cuisine",
+     "rating": 4.9,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "Healthy Food",
+      "Salad",
+      "Mediterranean"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Santé Spa Cuisine offers a high 4.9★ rating and fits your medium budget at ₹1,000 for two, making it an excellent value choice in Indiranagar.",
+     "match_highlights": [
+      "Healthy Food",
+      "4.9★",
+      "₹1,000 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_2f4b4627b7a2",
+     "name": "The Pizza Bakery",
+     "rating": 4.8,
+     "cost_for_two": 1200,
+     "cuisines": [
+      "Italian",
+      "Pizza",
+      "Beverages"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "The Pizza Bakery scores 4.8★ with strong votes and stays within your budget at ₹1,200 for two, perfect for a tasty Italian‑style meal.",
+     "match_highlights": [
+      "Italian",
+      "4.8★",
+      "₹1,200 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_73f77c971421",
+     "name": "Toit",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian",
+      "American",
+      "Pizza"
+     ],
+     "rest_type": "Microbrewery",
+     "explanation": "Toit’s 4.7★ rating and huge popularity (14,956 votes) make it a top pick, and its cost of ₹1,500 for two matches the upper edge of your budget.",
+     "match_highlights": [
+      "Microbrewery",
+      "4.7★",
+      "₹1,500 for two",
+      "Drinks & nightlife"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "rating": 4.6,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Mexican"
+     ],
+     "rest_type": "Bar, Casual Dining",
+     "explanation": "Burma Burma also has a 4.7★ rating and fits comfortably within your budget at ₹1,500 for two, offering a unique Burmese menu.",
+     "match_highlights": [
+      "Burmese",
+      "4.7★",
+      "₹1,500 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_4d03a42d70ca",
+     "name": "Chianti",
+     "rating": 4.6,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Chianti provides a solid 4.6★ rating, good vote count, and stays at ₹1,500 for two, ideal for classic Italian dishes.",
+     "match_highlights": [
+      "Italian",
+      "4.6★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_d4248a82fe8d",
+     "name": "Santé Spa Cuisine",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_2f4b4627b7a2",
+     "name": "The Pizza Bakery",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_73f77c971421",
+     "name": "Toit",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [
+      "rating 4.7 quoted, data says 4.6",
+      "mentions \"burmese\" cuisine, data lists chinese, continental, north indian, mexican"
+     ],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_4d03a42d70ca",
+     "name": "Chianti",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "budget_high_indiranagar",
+   "covers": [
+    "P5-02"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2538,
+   "llm_latency_ms": 2525,
+   "prompt_tokens": 3112,
+   "completion_tokens": 899,
+   "candidates": 18,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top recommendation is Barbeque Nation, the highest‑rated option within your budget. Smoke House Deli and Sly Granny follow closely, offering strong ratings and diverse cuisines, while Mamagoto and Bombay Brasserie provide solid value and popularity for a high‑budget dining experience.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_3422b97c8d6d",
+     "name": "Barbeque Nation",
+     "rating": 4.7,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "North Indian",
+      "European",
+      "Mediterranean",
+      "BBQ",
+      "Kebab"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Barbeque Nation offers a high‑end buffet experience in Indiranagar with a rating of 4.7★ and a cost of ₹1,600 for two, fitting your high‑budget preference.",
+     "match_highlights": [
+      "BBQ",
+      "4.7★",
+      "₹1,600 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_8ed1c71fb027",
+     "name": "Smoke House Deli",
+     "rating": 4.6,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "European",
+      "Italian",
+      "Desserts",
+      "Salad",
+      "Juices",
+      "Steak"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Smoke House Deli matches your budget at ₹1,600 for two, provides a strong 4.6★ rating and a wide European/Italian menu, plus online ordering if you prefer delivery.",
+     "match_highlights": [
+      "Italian",
+      "4.6★",
+      "₹1,600 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_58b7e40fbecf",
+     "name": "Sly Granny - The Community House",
+     "rating": 4.5,
+     "cost_for_two": 2500,
+     "cuisines": [
+      "Modern Indian",
+      "European",
+      "American"
+     ],
+     "rest_type": "Fine Dining, Bar",
+     "explanation": "Sly Granny is a fine‑dining spot with a 4.5★ rating; although its cost is higher at ₹2,500 for two, it still meets your high‑budget criterion and offers a modern Indian‑European blend.",
+     "match_highlights": [
+      "Modern Indian",
+      "4.5★",
+      "₹2,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_6048e7f44438",
+     "name": "Mamagoto",
+     "rating": 4.4,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "Asian",
+      "Thai",
+      "Chinese",
+      "BBQ",
+      "Momos"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Mamagoto serves Asian and Thai flavors, rates 4.4★, and costs ₹1,600 for two, making it a solid high‑budget choice with good popularity (2,580 votes).",
+     "match_highlights": [
+      "Asian",
+      "4.4★",
+      "₹1,600 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_76909d49f5a3",
+     "name": "Bombay Brasserie",
+     "rating": 4.4,
+     "cost_for_two": 1800,
+     "cuisines": [
+      "Modern Indian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Bombay Brasserie offers modern Indian cuisine at ₹1,800 for two, holds a 4.4★ rating and has 1,909 votes, fitting your budget and preference for well‑rated spots.",
+     "match_highlights": [
+      "Modern Indian",
+      "4.4★",
+      "₹1,800 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_3422b97c8d6d",
+     "name": "Barbeque Nation",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_8ed1c71fb027",
+     "name": "Smoke House Deli",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_58b7e40fbecf",
+     "name": "Sly Granny - The Community House",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6048e7f44438",
+     "name": "Mamagoto",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_76909d49f5a3",
+     "name": "Bombay Brasserie",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "rare_burmese",
+   "covers": [
+    "P5-03"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1568,
+   "llm_latency_ms": 1551,
+   "prompt_tokens": 1825,
+   "completion_tokens": 475,
+   "candidates": 7,
+   "relaxations": [],
+   "notes": [
+    "Showing restaurants from all over Bangalore."
+   ],
+   "summary": "All three restaurants serve Burmese cuisine, with Burma Burma offering the highest rating and popularity. The Asian Curry House provides the best value, while Tim Tai adds the option of table booking for added convenience.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_b34c8ee76630",
+     "name": "Burma Burma",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Asian",
+      "Burmese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Burma Burma in Indiranagar serves authentic Burmese dishes like Khao Suey and Samosa Soup, matching your craving for Burmese cuisine, and it leads with a 4.7★ rating and strong popularity.",
+     "match_highlights": [
+      "Burmese",
+      "4.7★",
+      "₹1,500 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_92aa647fab6d",
+     "name": "The Asian Curry House",
+     "rating": 4.5,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "Vietnamese",
+      "Thai",
+      "Burmese",
+      "Japanese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "The Asian Curry House in Malleshwaram also offers Burmese options such as Khao Suey, with a solid 4.5★ rating and a lower price point of ₹1,000 for two, making it good value.",
+     "match_highlights": [
+      "Burmese",
+      "4.5★",
+      "₹1,000 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_98b063085204",
+     "name": "Tim Tai",
+     "rating": 4.4,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Chinese",
+      "Thai",
+      "Asian",
+      "Malaysian",
+      "Vietnamese",
+      "Sri Lankan",
+      "Burmese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Tim Tai in Koramangala includes Burmese dishes among a broader Asian menu, has a respectable 4.4★ rating and the convenience of table booking if you prefer a reserved spot.",
+     "match_highlights": [
+      "Burmese",
+      "4.4★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_b34c8ee76630",
+     "name": "Burma Burma",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_92aa647fab6d",
+     "name": "The Asian Curry House",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_98b063085204",
+     "name": "Tim Tai",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "rare_lebanese_malleshwaram",
+   "covers": [
+    "P5-03",
+    "P5-08"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2246,
+   "llm_latency_ms": 2232,
+   "prompt_tokens": 3943,
+   "completion_tokens": 787,
+   "candidates": 25,
+   "relaxations": [
+    "cuisine"
+   ],
+   "notes": [
+    "Not enough Lebanese restaurants matched, so we also included other cuisines."
+   ],
+   "summary": "The top three recommendations are exact Lebanese matches, with The Persian Terrace leading due to its higher rating and fine‑dining ambience. If you’re willing to explore beyond Lebanese, Punjab Grill and Chili's provide excellent ratings and popular appeal, rounding out the five best fits.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_beed4f8a4dc1",
+     "name": "The Persian Terrace - Sheraton Grand Bangalore Hotel...",
+     "rating": 4.2,
+     "cost_for_two": 2500,
+     "cuisines": [
+      "Lebanese",
+      "Mediterranean",
+      "Afghan"
+     ],
+     "rest_type": "Fine Dining",
+     "explanation": "The Persian Terrace offers Lebanese and Mediterranean dishes in a fine‑dining setting right in Malleshwaram, matching your cuisine and location preferences with a solid 4.2★ rating.",
+     "match_highlights": [
+      "Lebanese",
+      "4.2★",
+      "₹2,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_528a38d5027e",
+     "name": "Falafel's - The Lebanese Haus",
+     "rating": 3.9,
+     "cost_for_two": 300,
+     "cuisines": [
+      "Lebanese"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Falafel's is a dedicated Lebanese quick‑bites spot in Malleshwaram, perfect if you want a casual, affordable meal; it rates 3.9★.",
+     "match_highlights": [
+      "Lebanese",
+      "3.9★",
+      "₹300 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_dcb726f3bb88",
+     "name": "Marhaba",
+     "rating": 2.7,
+     "cost_for_two": 550,
+     "cuisines": [
+      "North Indian",
+      "Lebanese",
+      "Rolls"
+     ],
+     "rest_type": "Food Court",
+     "explanation": "Marhaba serves a mix of North Indian and Lebanese items in a food‑court style; while its rating is lower (2.7★), it still satisfies the Lebanese cuisine filter.",
+     "match_highlights": [
+      "Lebanese",
+      "2.7★",
+      "₹550 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_6a5c8dbf654a",
+     "name": "Punjab Grill",
+     "rating": 4.9,
+     "cost_for_two": 2000,
+     "cuisines": [
+      "North Indian",
+      "Mughlai"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Although not Lebanese, Punjab Grill is a highly rated (4.9★) North Indian/Mughlai restaurant in Malleshwaram, offering a premium dining experience that may appeal if you’re open to other cuisines.",
+     "match_highlights": [
+      "North Indian",
+      "4.9★",
+      "₹2,000 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    },
+    {
+     "rank": 5,
+     "id": "r_426dc81bc95e",
+     "name": "Chili's American Grill & Bar",
+     "rating": 4.8,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "American",
+      "Tex-Mex",
+      "Burger",
+      "BBQ",
+      "Mexican"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "Chili's American Grill & Bar, while serving American and Tex‑Mex fare, is a top‑rated (4.8★) casual‑dining spot in Malleshwaram and could be a fun alternative after the Lebanese options.",
+     "match_highlights": [
+      "American",
+      "4.8★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_beed4f8a4dc1",
+     "name": "The Persian Terrace - Sheraton Grand Bangalore Hotel...",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_528a38d5027e",
+     "name": "Falafel's - The Lebanese Haus",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_dcb726f3bb88",
+     "name": "Marhaba",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6a5c8dbf654a",
+     "name": "Punjab Grill",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_426dc81bc95e",
+     "name": "Chili's American Grill & Bar",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "high_rating_whitefield",
+   "covers": [
+    "P5-04"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Biergarten: states \"atmosphere\" as fact: \"Biergarten hits the 4.7★ mark and leads the 4.7‑rated group with 7,064 votes, plus it provides a microbrewery atmosphere\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2048,
+   "llm_latency_ms": 2039,
+   "prompt_tokens": 1815,
+   "completion_tokens": 820,
+   "candidates": 7,
+   "relaxations": [],
+   "notes": [],
+   "summary": "Flechazo stands out with the highest rating and strong popularity, followed by AB's which offers a similarly high rating with many votes. Among the 4.7★ options, Biergarten leads in votes, while Mainland China adds online ordering convenience and Maziga provides solid value with a modern Indian twist.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_d451e940bd48",
+     "name": "Flechazo",
+     "rating": 4.9,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Asian",
+      "Mediterranean",
+      "North Indian",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Flechazo tops the list with a stellar 4.9★ rating and over 3,000 votes, and it’s right in Whitefield, matching your location perfectly.",
+     "match_highlights": [
+      "Asian, Mediterranean, BBQ",
+      "4.9★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_cb01499a9780",
+     "name": "AB's - Absolute Barbecues",
+     "rating": 4.8,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "European",
+      "Mediterranean",
+      "North Indian",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "AB's - Absolute Barbecues also meets your rating threshold with 4.8★ and a strong 3,009 votes, offering a wide mix of cuisines and a comfortable casual‑dining vibe.",
+     "match_highlights": [
+      "European, Mediterranean, BBQ",
+      "4.8★",
+      "₹1,600 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_600490c92256",
+     "name": "Biergarten",
+     "rating": 4.7,
+     "cost_for_two": 2400,
+     "cuisines": [
+      "Continental",
+      "European",
+      "BBQ",
+      "Chinese",
+      "Asian"
+     ],
+     "rest_type": "Microbrewery, Pub",
+     "explanation": "Biergarten hits the 4.7★ mark and leads the 4.7‑rated group with 7,064 votes, plus it provides a microbrewery atmosphere for a fun night out.",
+     "match_highlights": [
+      "Continental, European, BBQ",
+      "4.7★",
+      "₹2,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_a6a21974475a",
+     "name": "Mainland China",
+     "rating": 4.7,
+     "cost_for_two": 1700,
+     "cuisines": [
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Mainland China meets the 4.7★ minimum, has solid 1,562 votes and offers online ordering, which adds convenience if you prefer delivery or take‑away.",
+     "match_highlights": [
+      "Chinese",
+      "4.7★",
+      "₹1,700 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_d374d5f70e5c",
+     "name": "Maziga",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Modern Indian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Maziga also satisfies the 4.7★ rating and brings a modern Indian menu; its 292 votes and mid‑range price make it a good value choice among the top picks.",
+     "match_highlights": [
+      "Modern Indian",
+      "4.7★",
+      "₹1,500 for two",
+      "Casual Dining"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_d451e940bd48",
+     "name": "Flechazo",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_cb01499a9780",
+     "name": "AB's - Absolute Barbecues",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_600490c92256",
+     "name": "Biergarten",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"atmosphere\" as fact: \"Biergarten hits the 4.7★ mark and leads the 4.7‑rated group with 7,064 votes, plus it provides a microbrewery atmosphere\""
+     ]
+    },
+    {
+     "id": "r_a6a21974475a",
+     "name": "Mainland China",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_d374d5f70e5c",
+     "name": "Maziga",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "soft_quick_service",
+   "covers": [
+    "P5-05"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Aligarh House: states \"speedy\" as fact: \"Aligarh House provides a range of North Indian biryanis and snacks for ₹400, has a solid 4.4★ rating, and is a delivery‑\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2471,
+   "llm_latency_ms": 2455,
+   "prompt_tokens": 3854,
+   "completion_tokens": 870,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top choices are all quick‑service spots in HSR under ₹500, with the highest‑rated and cheapest option being Raghavendra Tiffin. Mumbai Tiffin and Aligarh House follow closely, offering solid ratings and fast delivery, while Leon Grill and Shree Muthahalli Veg provide additional variety within the same budget.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_e19946504265",
+     "name": "Raghavendra Tiffin",
+     "rating": 4.4,
+     "cost_for_two": 150,
+     "cuisines": [
+      "South Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Raghavendra Tiffin offers South Indian staples at just ₹150 for two and has a 4.4★ rating, making it a fast, cheap lunch spot that fits your quick‑service need.",
+     "match_highlights": [
+      "South Indian",
+      "4.4★",
+      "₹150 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_65ac32bc624c",
+     "name": "Mumbai Tiffin",
+     "rating": 4.4,
+     "cost_for_two": 400,
+     "cuisines": [
+      "North Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Mumbai Tiffin serves North Indian thalis for ₹400, is rated 4.4★, and is listed as a Quick Bites venue, so you can get a hearty meal fast and within budget.",
+     "match_highlights": [
+      "North Indian",
+      "4.4★",
+      "₹400 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_dd0f0ba1c0f6",
+     "name": "Aligarh House",
+     "rating": 4.4,
+     "cost_for_two": 400,
+     "cuisines": [
+      "North Indian",
+      "Biryani",
+      "Awadhi",
+      "Mughlai"
+     ],
+     "rest_type": "Delivery",
+     "explanation": "Aligarh House provides a range of North Indian biryanis and snacks for ₹400, has a solid 4.4★ rating, and is a delivery‑only outlet, perfect for a speedy lunch.",
+     "match_highlights": [
+      "North Indian",
+      "4.4★",
+      "₹400 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_fc1ed6126d58",
+     "name": "Leon Grill",
+     "rating": 4.3,
+     "cost_for_two": 450,
+     "cuisines": [
+      "Turkish",
+      "Arabian",
+      "Fast Food",
+      "Desserts",
+      "Healthy Food",
+      "Salad"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Leon Grill offers Turkish and fast‑food items for ₹450, with a 4.3★ rating and Quick Bites classification, giving you diverse quick‑service options within your price range.",
+     "match_highlights": [
+      "Turkish",
+      "4.3★",
+      "₹450 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_5c2bcfc089ac",
+     "name": "Shree Muthahalli Veg",
+     "rating": 4.2,
+     "cost_for_two": 300,
+     "cuisines": [
+      "South Indian",
+      "North Indian",
+      "Chinese",
+      "Juices",
+      "Ice Cream"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Shree Muthahalli Veg serves South Indian and other dishes for ₹300, holds a 4.2★ rating, and is a Quick Bites place, matching your need for a fast, affordable lunch.",
+     "match_highlights": [
+      "South Indian",
+      "4.2★",
+      "₹300 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_e19946504265",
+     "name": "Raghavendra Tiffin",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_65ac32bc624c",
+     "name": "Mumbai Tiffin",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_dd0f0ba1c0f6",
+     "name": "Aligarh House",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"speedy\" as fact: \"Aligarh House provides a range of North Indian biryanis and snacks for ₹400, has a solid 4.4★ rating, and is a delivery‑\""
+     ]
+    },
+    {
+     "id": "r_fc1ed6126d58",
+     "name": "Leon Grill",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_5c2bcfc089ac",
+     "name": "Shree Muthahalli Veg",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 1.0,
+    "candidate_share": 0.6,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_delivery",
+   "covers": [
+    "P5-05"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 3097,
+   "llm_latency_ms": 3084,
+   "prompt_tokens": 3787,
+   "completion_tokens": 1184,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "All five picks serve Biryani, meet your delivery requirement, and exceed the 3.8 minimum rating. eat.fit leads with the highest rating, while the others balance strong ratings, popularity, and affordable prices.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_1c4fb24d57dd",
+     "name": "eat.fit",
+     "rating": 4.5,
+     "cost_for_two": 500,
+     "cuisines": [
+      "Healthy Food",
+      "North Indian",
+      "Biryani",
+      "Continental",
+      "Desserts"
+     ],
+     "rest_type": "Delivery",
+     "explanation": "eat.fit offers Biryani among many cuisines, has a strong 4.5★ rating, and supports online ordering and delivery, matching your desire to order in tonight.",
+     "match_highlights": [
+      "Biryani",
+      "4.5★",
+      "₹500 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_75b9a17dba9e",
+     "name": "Malabar Bay",
+     "rating": 4.2,
+     "cost_for_two": 800,
+     "cuisines": [
+      "Kerala",
+      "Seafood",
+      "Chinese",
+      "Biryani",
+      "Juices"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Malabar Bay serves Biryani, holds a solid 4.2★ rating with many votes, and provides delivery with online ordering, fitting your delivery preference.",
+     "match_highlights": [
+      "Biryani",
+      "4.2★",
+      "₹800 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_dc02a8e289d7",
+     "name": "Polamma's Mess",
+     "rating": 4.2,
+     "cost_for_two": 300,
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Biryani"
+     ],
+     "rest_type": "Mess",
+     "explanation": "Polamma's Mess includes Biryani on its menu, has a 4.2★ rating, and offers online ordering and delivery, though it’s a mess‑style venue.",
+     "match_highlights": [
+      "Biryani",
+      "4.2★",
+      "₹300 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_66b966a714b9",
+     "name": "Dadi's Dum Biryani",
+     "rating": 4.1,
+     "cost_for_two": 800,
+     "cuisines": [
+      "Biryani",
+      "North Indian",
+      "Mughlai"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Dadi's Dum Biryani focuses on Biryani, carries a 4.1★ rating with high popularity, and lets you order online for delivery.",
+     "match_highlights": [
+      "Biryani",
+      "4.1★",
+      "₹800 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_f0cb6e9163af",
+     "name": "The Biriyani Pedia",
+     "rating": 4.0,
+     "cost_for_two": 300,
+     "cuisines": [
+      "Biryani",
+      "North Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "The Biriyani Pedia offers Biryani, has a respectable 4.0★ rating, and supports online ordering and delivery, making it a convenient choice for tonight.",
+     "match_highlights": [
+      "Biryani",
+      "4.0★",
+      "₹300 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_1c4fb24d57dd",
+     "name": "eat.fit",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_75b9a17dba9e",
+     "name": "Malabar Bay",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_dc02a8e289d7",
+     "name": "Polamma's Mess",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_66b966a714b9",
+     "name": "Dadi's Dum Biryani",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f0cb6e9163af",
+     "name": "The Biriyani Pedia",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 1.0,
+    "candidate_share": 0.88,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_family_friendly",
+   "covers": [
+    "P5-06"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Empire Restaurant: states \"spacious\" as fact: \"While it doesn’t have table booking, its spacious setting and North Indian menu suit a dinner with kids.\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2233,
+   "llm_latency_ms": 2216,
+   "prompt_tokens": 4040,
+   "completion_tokens": 744,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top recommendation is Sea Lions BBQ & Grills for its highest rating and table‑booking option, ideal for families. Meghana Foods and Empire Restaurant follow with excellent ratings and affordable prices, while Cable Car and Subz round out the list with solid ratings and the convenience of booking a table.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_fa116e918fc9",
+     "name": "Sea Lions BBQ & Grills",
+     "rating": 4.6,
+     "cost_for_two": 1100,
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Mughlai",
+      "Mexican",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Sea Lions BBQ & Grills offers a high 4.6★ rating and takes table bookings, which makes it convenient for a family dinner with young kids. Its North Indian menu and moderate cost of ₹1,100 for two fit your cuisine and budget preferences.",
+     "match_highlights": [
+      "North Indian",
+      "4.6★",
+      "₹1,100 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "rating": 4.5,
+     "cost_for_two": 600,
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Meghana Foods is a top‑rated 4.5★ spot with a very affordable ₹600 for two, perfect for a family outing, though it doesn’t offer table booking. It serves a range of North Indian dishes you’ll enjoy.",
+     "match_highlights": [
+      "North Indian",
+      "4.5★",
+      "₹600 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "rating": 4.4,
+     "cost_for_two": 750,
+     "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "South Indian",
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Empire Restaurant combines a solid 4.4★ rating with a family‑friendly casual‑dining vibe and a cost of ₹750 for two. While it doesn’t have table booking, its spacious setting and North Indian menu suit a dinner with kids.",
+     "match_highlights": [
+      "North Indian",
+      "4.4★",
+      "₹750 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_434d79467463",
+     "name": "Cable Car",
+     "rating": 4.3,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "North Indian",
+      "Italian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Cable Car provides a 4.3★ rating, table booking, and a cost of ₹1,000 for two, making it a comfortable choice for families. Its North Indian offerings are complemented by other cuisines if you want variety.",
+     "match_highlights": [
+      "North Indian",
+      "4.3★",
+      "₹1,000 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_deecce5cc736",
+     "name": "Subz",
+     "rating": 4.2,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "North Indian",
+      "South Indian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Subz scores 4.2★ and allows table bookings, with a price of ₹1,000 for two. The North Indian menu and casual‑dining format are well‑suited for a relaxed family dinner.",
+     "match_highlights": [
+      "North Indian",
+      "4.2★",
+      "₹1,000 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_fa116e918fc9",
+     "name": "Sea Lions BBQ & Grills",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"spacious\" as fact: \"While it doesn’t have table booking, its spacious setting and North Indian menu suit a dinner with kids.\""
+     ]
+    },
+    {
+     "id": "r_434d79467463",
+     "name": "Cable Car",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_deecce5cc736",
+     "name": "Subz",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 1.0,
+    "candidate_share": 0.84,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_romantic",
+   "covers": [
+    "P5-06"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Tipsy Bull - The Bar Exchange: states \"lively\" as fact: \"Tipsy Bull offers a 4.6★ rating, a diverse menu and table booking, fitting your medium‑budget range and providing a live\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2831,
+   "llm_latency_ms": 2817,
+   "prompt_tokens": 4027,
+   "completion_tokens": 846,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "Santé Spa Cuisine leads with the highest rating and a booking option, perfect for a romantic evening. The Pizza Bakery and Chianti follow closely, offering excellent food, good ratings, and reservation support, while Tipsy Bull adds variety with a bar vibe. Toit rounds out the list with a top rating but no booking, still fitting your budget and offering a lively atmosphere.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_d4248a82fe8d",
+     "name": "Santé Spa Cuisine",
+     "rating": 4.9,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "Healthy Food",
+      "Salad",
+      "Mediterranean"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Santé Spa Cuisine offers a 4.9★ rating, a cozy casual‑dining vibe and allows table booking, making it a great spot for a romantic anniversary dinner within your medium budget.",
+     "match_highlights": [
+      "4.9★",
+      "₹1,000 for two",
+      "Table booking",
+      "Mediterranean"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_2f4b4627b7a2",
+     "name": "The Pizza Bakery",
+     "rating": 4.8,
+     "cost_for_two": 1200,
+     "cuisines": [
+      "Italian",
+      "Pizza",
+      "Beverages"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "The Pizza Bakery scores 4.8★, stays well inside your price range and supports table reservations, so you can enjoy a tasty pizza‑centric dinner in a relaxed setting.",
+     "match_highlights": [
+      "4.8★",
+      "₹1,200 for two",
+      "Table booking",
+      "Italian"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_4d03a42d70ca",
+     "name": "Chianti",
+     "rating": 4.6,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Chianti’s 4.6★ rating, Italian menu and available table booking make it a classic choice for a special dinner for two without exceeding your budget.",
+     "match_highlights": [
+      "4.6★",
+      "₹1,500 for two",
+      "Table booking",
+      "Italian"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "rating": 4.6,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Mexican"
+     ],
+     "rest_type": "Bar, Casual Dining",
+     "explanation": "Tipsy Bull offers a 4.6★ rating, a diverse menu and table booking, fitting your medium‑budget range and providing a lively yet intimate atmosphere for an anniversary.",
+     "match_highlights": [
+      "4.6★",
+      "₹1,400 for two",
+      "Table booking",
+      "Bar"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_73f77c971421",
+     "name": "Toit",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian",
+      "American",
+      "Pizza"
+     ],
+     "rest_type": "Microbrewery",
+     "explanation": "Toit has a strong 4.7★ rating and stays at the top of your budget; while it doesn’t take bookings, its microbrewery setting and popular dishes can still create a memorable dinner for two.",
+     "match_highlights": [
+      "4.7★",
+      "₹1,500 for two",
+      "Microbrewery",
+      "Italian"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_d4248a82fe8d",
+     "name": "Santé Spa Cuisine",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_2f4b4627b7a2",
+     "name": "The Pizza Bakery",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_4d03a42d70ca",
+     "name": "Chianti",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"lively\" as fact: \"Tipsy Bull offers a 4.6★ rating, a diverse menu and table booking, fitting your medium‑budget range and providing a live\""
+     ]
+    },
+    {
+     "id": "r_73f77c971421",
+     "name": "Toit",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 0.8,
+    "candidate_share": 0.56,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_big_group",
+   "covers": [
+    "P5-06"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 4258,
+   "llm_latency_ms": 4243,
+   "prompt_tokens": 3988,
+   "completion_tokens": 1008,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "All five picks are exact matches for your location, budget and rating, and they each support table bookings, which is helpful for a party of ten. Flechazo leads with the highest rating and a buffet option, while the others provide strong ratings, diverse cuisines and the ability to reserve seats for your group.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_d451e940bd48",
+     "name": "Flechazo",
+     "rating": 4.9,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Asian",
+      "Mediterranean",
+      "North Indian",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Flechazo offers a buffet spread, a high 4.9★ rating and table‑booking, making it a solid choice for a large group of ten colleagues within your medium budget.",
+     "match_highlights": [
+      "Asian, Mediterranean, BBQ",
+      "4.9★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_f5c6e3914f94",
+     "name": "Galito's",
+     "rating": 4.6,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "African",
+      "Burger",
+      "Desserts",
+      "Beverages",
+      "Fast Food"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Galito's provides a varied menu, strong 4.6★ rating, and accepts table bookings, fitting your budget and group size needs.",
+     "match_highlights": [
+      "African, Burger",
+      "4.6★",
+      "₹1,000 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_9a37447bf9e0",
+     "name": "Bloomsbury's Global Kitchen & Bakehouse",
+     "rating": 4.5,
+     "cost_for_two": 900,
+     "cuisines": [
+      "American",
+      "Cafe",
+      "Continental",
+      "French",
+      "Burger",
+      "Mexican",
+      "Desserts",
+      "Pizza"
+     ],
+     "rest_type": "Cafe, Dessert Parlor",
+     "explanation": "Bloomsbury's Global Kitchen & Bakehouse has a 4.5★ rating, a diverse menu and table‑booking, suitable for a big group while staying in the ₹501‑₹1,500 range.",
+     "match_highlights": [
+      "American, Continental, Pizza",
+      "4.5★",
+      "₹900 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_553237fc64e7",
+     "name": "Onesta",
+     "rating": 4.4,
+     "cost_for_two": 600,
+     "cuisines": [
+      "Pizza",
+      "Cafe",
+      "Italian"
+     ],
+     "rest_type": "Casual Dining, Cafe",
+     "explanation": "Onesta offers Italian‑style pizza and pasta, a solid 4.4★ rating, and lets you book tables, keeping within your medium budget for a group gathering.",
+     "match_highlights": [
+      "Pizza, Italian",
+      "4.4★",
+      "₹600 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_90d7e3526ed1",
+     "name": "Salt - Indian Restaurant - Bar & Grill",
+     "rating": 4.4,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "North Indian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Salt – Indian Restaurant – Bar & Grill has a 4.4★ rating, table‑booking available, and a cost of ₹1,500 for two, matching your budget and group requirement.",
+     "match_highlights": [
+      "North Indian",
+      "4.4★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_d451e940bd48",
+     "name": "Flechazo",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f5c6e3914f94",
+     "name": "Galito's",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_9a37447bf9e0",
+     "name": "Bloomsbury's Global Kitchen & Bakehouse",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_553237fc64e7",
+     "name": "Onesta",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_90d7e3526ed1",
+     "name": "Salt - Indian Restaurant - Bar & Grill",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 1.0,
+    "candidate_share": 0.56,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_craft_beer",
+   "covers": [
+    "P5-06"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "explanations: Sly Granny - The Community House: states \"lively\" as fact: \"Sly Granny offers a fine‑dining setting with a dedicated bar, serving cocktails and a solid beer selection, which matche\"; The Humming Tree: states \"lively\" as fact: \"Nevermind is a bar‑focused casual dining spot with a vibrant atmosphere and a good range of drinks, fitting your craft‑b\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2581,
+   "llm_latency_ms": 2570,
+   "prompt_tokens": 3119,
+   "completion_tokens": 937,
+   "candidates": 18,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top picks are all bar‑oriented spots that serve beer and create a lively atmosphere. Sly Granny leads with the highest rating and a fine‑dining twist, while Nevermind and LOFT38 offer strong bar vibes at slightly lower price points, and Bootlegger and Arena round out the list with solid beer menus.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_58b7e40fbecf",
+     "name": "Sly Granny - The Community House",
+     "rating": 4.5,
+     "cost_for_two": 2500,
+     "cuisines": [
+      "Modern Indian",
+      "European",
+      "American"
+     ],
+     "rest_type": "Fine Dining, Bar",
+     "explanation": "Sly Granny offers a fine‑dining setting with a dedicated bar, serving cocktails and a solid beer selection, which matches your desire for a lively bar vibe while staying within your high‑budget range.",
+     "match_highlights": [
+      "Fine Dining, Bar",
+      "4.5★",
+      "₹2,500 for two",
+      "Pubs and bars"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_cda81c520b06",
+     "name": "The Humming Tree",
+     "rating": 4.0,
+     "cost_for_two": 2000,
+     "cuisines": [
+      "Fast Food",
+      "European"
+     ],
+     "rest_type": "Lounge",
+     "explanation": "Nevermind is a bar‑focused casual dining spot with a vibrant atmosphere and a good range of drinks, fitting your craft‑beer and lively vibe preference, and its cost fits your budget.",
+     "match_highlights": [
+      "Bar, Casual Dining",
+      "4.4★",
+      "₹2,000 for two",
+      "Drinks & nightlife"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_b1c974dc4235",
+     "name": "LOFT38",
+     "rating": 4.3,
+     "cost_for_two": 1900,
+     "cuisines": [
+      "Italian",
+      "BBQ",
+      "Asian",
+      "Fast Food"
+     ],
+     "rest_type": "Lounge, Casual Dining",
+     "explanation": "LOFT38 combines a lounge ambience with a strong drinks & nightlife focus, offering cocktails and a beer menu that should satisfy your bar vibe while staying comfortably within your budget.",
+     "match_highlights": [
+      "Lounge, Casual Dining",
+      "4.3★",
+      "₹1,900 for two",
+      "Drinks & nightlife"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_3f729cc7d359",
+     "name": "Bootlegger",
+     "rating": 4.1,
+     "cost_for_two": 1800,
+     "cuisines": [
+      "Continental",
+      "Steak"
+     ],
+     "rest_type": "Lounge",
+     "explanation": "Bootlegger is a lounge that highlights both cocktails and beer, providing a lively bar atmosphere that aligns with your preferences, and its price is just above ₹1,800 for two.",
+     "match_highlights": [
+      "Lounge",
+      "4.1★",
+      "₹1,800 for two",
+      "Drinks & nightlife"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_382200accef2",
+     "name": "Arena - Artisanal Brewkitchen",
+     "rating": 4.1,
+     "cost_for_two": 2000,
+     "cuisines": [
+      "Sushi",
+      "Continental",
+      "Pizza",
+      "Italian",
+      "Asian"
+     ],
+     "rest_type": "Pub, Casual Dining",
+     "explanation": "Arena – Artisanal Brewkitchen is a pub‑style venue with a solid beer selection and a bustling vibe, fitting your craft‑beer craving and staying within the high‑budget range.",
+     "match_highlights": [
+      "Pub, Casual Dining",
+      "4.1★",
+      "₹2,000 for two",
+      "Pubs and bars"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_58b7e40fbecf",
+     "name": "Sly Granny - The Community House",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"lively\" as fact: \"Sly Granny offers a fine‑dining setting with a dedicated bar, serving cocktails and a solid beer selection, which matche\""
+     ]
+    },
+    {
+     "id": "r_cda81c520b06",
+     "name": "The Humming Tree",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"lively\" as fact: \"Nevermind is a bar‑focused casual dining spot with a vibrant atmosphere and a good range of drinks, fitting your craft‑b\""
+     ]
+    },
+    {
+     "id": "r_b1c974dc4235",
+     "name": "LOFT38",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_3f729cc7d359",
+     "name": "Bootlegger",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_382200accef2",
+     "name": "Arena - Artisanal Brewkitchen",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "soft_preference": {
+    "shown_share": 1.0,
+    "candidate_share": 0.5,
+    "ok": true
+   },
+   "repeat": 1
+  },
+  {
+   "id": "soft_multiple",
+   "covers": [
+    "P5-07"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": false,
+    "explanations": false,
+    "summary": true
+   },
+   "issues": [
+    "grounding: unknown ids ['r_biergarten'], duplicates 1",
+    "explanations: The Black Pearl: rating 4.9 quoted, data says 4.7, states \"quick service\" as fact: \"Asia Kitchen offers a 4.9★ rating, online ordering and table booking, which fits your need for quick service and a famil\"; Belgian Waffle Factory: states \"fast service\" as fact: \"Belgian Waffle Factory also scores 4.9★ and supports online ordering, giving fast service for a family outing, though it\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2190,
+   "llm_latency_ms": 2155,
+   "prompt_tokens": 4245,
+   "completion_tokens": 803,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": null,
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_6ba43ae7975d",
+     "name": "The Black Pearl",
+     "rating": 4.7,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "North Indian",
+      "European",
+      "Mediterranean"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "Asia Kitchen offers a 4.9★ rating, online ordering and table booking, which fits your need for quick service and a family‑friendly spot where you can plan ahead.",
+     "match_highlights": [
+      "Asian, Chinese, Thai",
+      "4.9★",
+      "₹1,500 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_e1f7e5dbb321",
+     "name": "Belgian Waffle Factory",
+     "rating": 4.9,
+     "cost_for_two": 400,
+     "cuisines": [
+      "Desserts"
+     ],
+     "rest_type": "Dessert Parlor",
+     "explanation": "Belgian Waffle Factory also scores 4.9★ and supports online ordering, giving fast service for a family outing, though it doesn’t take reservations.",
+     "match_highlights": [
+      "Desserts",
+      "4.9★",
+      "₹400 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_5682a1945cd8",
+     "name": "Truffles",
+     "rating": 4.7,
+     "cost_for_two": 900,
+     "cuisines": [
+      "Cafe",
+      "American",
+      "Burger",
+      "Steak"
+     ],
+     "rest_type": "Cafe, Casual Dining",
+     "explanation": "Truffles (4.7★) is a popular cafe‑casual spot with a wide menu; while it doesn’t take reservations, its fast‑service style works well for quick family meals.",
+     "match_highlights": [
+      "Cafe, American",
+      "4.7★",
+      "₹900 for two",
+      "Casual Dining"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 4,
+     "id": "r_a830da8ed7af",
+     "name": "Asia Kitchen By Mainland China",
+     "rating": 4.9,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Asian",
+      "Chinese",
+      "Thai",
+      "Momos"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "Rated 4.9 (2,256 votes), serves Asian, Chinese and Thai, about ₹1,500 for two.",
+     "match_highlights": [
+      "Asian",
+      "4.9★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": false,
+     "exact_match": true
+    },
+    {
+     "rank": 5,
+     "id": "r_05c4a3b6c03b",
+     "name": "Chianti",
+     "rating": 4.7,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Italian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Rated 4.7 (4,872 votes), serves Italian, about ₹1,500 for two.",
+     "match_highlights": [
+      "Italian",
+      "4.7★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": false,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [
+     "r_biergarten"
+    ],
+    "duplicates": 1,
+    "ok": false
+   },
+   "explanations": [
+    {
+     "id": "r_6ba43ae7975d",
+     "name": "The Black Pearl",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [
+      "rating 4.9 quoted, data says 4.7"
+     ],
+     "unsupported_claims": [
+      "states \"quick service\" as fact: \"Asia Kitchen offers a 4.9★ rating, online ordering and table booking, which fits your need for quick service and a famil\""
+     ]
+    },
+    {
+     "id": "r_e1f7e5dbb321",
+     "name": "Belgian Waffle Factory",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"fast service\" as fact: \"Belgian Waffle Factory also scores 4.9★ and supports online ordering, giving fast service for a family outing, though it\""
+     ]
+    },
+    {
+     "id": "r_5682a1945cd8",
+     "name": "Truffles",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "relax_small_area",
+   "covers": [
+    "P5-08"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1177,
+   "llm_latency_ms": 1167,
+   "prompt_tokens": 1086,
+   "completion_tokens": 240,
+   "candidates": 1,
+   "relaxations": [
+    "rating",
+    "cuisine"
+   ],
+   "notes": [
+    "We lowered the minimum rating from 4.5 to 4.0 to find more options.",
+    "Not enough Italian restaurants matched, so we also included other cuisines.",
+    "Only 1 restaurant in Hebbal match your preferences."
+   ],
+   "summary": "The only available restaurant matches your location but not the Italian cuisine or the original rating requirement. It offers affordable bakery treats, so if you’re flexible on cuisine and rating, it could be worth trying.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_216886da5282",
+     "name": "Frosted Memories",
+     "rating": 4.0,
+     "cost_for_two": 200,
+     "cuisines": [
+      "Bakery"
+     ],
+     "rest_type": "Bakery",
+     "explanation": "Frosted Memories is a bakery in Hebbal that fits your location, but it serves bakery items rather than Italian cuisine and its rating is 4.0, which is below your original 4.5 threshold (relaxed to 4.0). It may still be a tasty option if you’re open to sweets.",
+     "match_highlights": [
+      "Bakery",
+      "4.0★",
+      "₹200 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    }
+   ],
+   "grounding": {
+    "returned": 1,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_216886da5282",
+     "name": "Frosted Memories",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "relax_high_budget_jayanagar",
+   "covers": [
+    "P5-08",
+    "P5-02"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "relaxed": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 4334,
+   "llm_latency_ms": 4318,
+   "prompt_tokens": 4028,
+   "completion_tokens": 799,
+   "candidates": 25,
+   "relaxations": [
+    "budget"
+   ],
+   "notes": [
+    "Some options are slightly outside your high budget."
+   ],
+   "summary": "Mainland China is the only exact match for your high‑budget requirement and scores well on rating and convenience. Sea Lions follows with the highest rating among the relaxed options, while Meghana and Empire provide strong ratings despite being cheaper, and Brew Meister meets the budget ceiling with a unique microbrewery experience.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_40ecf04f42f9",
+     "name": "Mainland China",
+     "rating": 4.3,
+     "cost_for_two": 1700,
+     "cuisines": [
+      "Chinese",
+      "Momos"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Mainland China is in Jayanagar and its cost for two is ₹1,700, which meets your high‑budget preference. It offers Chinese cuisine you can enjoy, and you can both order online or book a table.",
+     "match_highlights": [
+      "Chinese",
+      "4.3★",
+      "₹1,700 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_fa116e918fc9",
+     "name": "Sea Lions BBQ & Grills",
+     "rating": 4.6,
+     "cost_for_two": 1100,
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Mughlai",
+      "Mexican",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Sea Lions BBQ & Grills is also in Jayanagar, has a strong 4.6★ rating and a cost of ₹1,100 for two, slightly below your budget but still a premium‑feel spot with table booking available.",
+     "match_highlights": [
+      "BBQ",
+      "4.6★",
+      "₹1,100 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    },
+    {
+     "rank": 3,
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "rating": 4.5,
+     "cost_for_two": 600,
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Meghana Foods matches your location and offers a very high 4.5★ rating, though its cost for two is ₹600, which is below your high‑budget range; still, it’s a popular choice for biryani lovers.",
+     "match_highlights": [
+      "Biryani",
+      "4.5★",
+      "₹600 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    },
+    {
+     "rank": 4,
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "rating": 4.4,
+     "cost_for_two": 750,
+     "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "South Indian",
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Empire Restaurant is in Jayanagar, rated 4.4★ and provides a wide mix of North Indian, Mughlai and Chinese dishes; its cost for two is ₹750, below your budget but it’s a well‑rated casual‑dining spot.",
+     "match_highlights": [
+      "North Indian",
+      "4.4★",
+      "₹750 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    },
+    {
+     "rank": 5,
+     "id": "r_2237588cb53c",
+     "name": "Brew Meister",
+     "rating": 4.1,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "North Indian",
+      "Continental",
+      "Finger Food",
+      "American",
+      "Asian"
+     ],
+     "rest_type": "Microbrewery, Casual Dining",
+     "explanation": "Brew Meister offers a 4.1★ rating, a cost for two of ₹1,500 (right at your high‑budget threshold), and a microbrewery vibe with both food and drinks, plus table booking.",
+     "match_highlights": [
+      "Microbrewery",
+      "4.1★",
+      "₹1,500 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": false
+    }
+   ],
+   "grounding": {
+    "returned": 5,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_40ecf04f42f9",
+     "name": "Mainland China",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_fa116e918fc9",
+     "name": "Sea Lions BBQ & Grills",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_2237588cb53c",
+     "name": "Brew Meister",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "no_match_strict",
+   "covers": [
+    "P5-09"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "no_llm_call": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": false,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 9,
+   "llm_latency_ms": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "candidates": 0,
+   "relaxations": [
+    "rating",
+    "cuisine",
+    "budget"
+   ],
+   "notes": [
+    "No restaurants in Jakkur match your preferences, even after lowering the minimum rating to 4.4, including other cuisines and widening the budget. Try fewer filters."
+   ],
+   "summary": null,
+   "recommendations": [],
+   "repeat": 1
+  },
+  {
+   "id": "typo_location_and_cuisine",
+   "covers": [
+    "P5-10"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "note": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1751,
+   "llm_latency_ms": 1734,
+   "prompt_tokens": 4039,
+   "completion_tokens": 528,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [
+    "Showing results for Indiranagar (you typed \"Indranagar\").",
+    "Showing Chinese (you typed \"Chineese\")."
+   ],
+   "summary": "All three picks meet your location and Chinese cuisine criteria, with Tipsy Bull leading on rating and popularity. Pot‑O‑Noodles follows closely with a slightly lower price, while Mamagoto offers the added flexibility of online ordering and reservations.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "rating": 4.6,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Mexican"
+     ],
+     "rest_type": "Bar, Casual Dining",
+     "explanation": "Tipsy Bull offers a solid 4.6★ rating and a Chinese menu alongside other cuisines, fitting your Indiranagar location and Chinese preference. It’s a bar‑casual spot with table booking, so you can enjoy a relaxed dinner with friends.",
+     "match_highlights": [
+      "Chinese",
+      "4.6★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_38b378209e94",
+     "name": "Pot-O-Noodles",
+     "rating": 4.5,
+     "cost_for_two": 800,
+     "cuisines": [
+      "Chinese",
+      "Asian",
+      "Japanese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Pot‑O‑Noodles scores 4.5★ and focuses on Chinese and Asian dishes, matching your cuisine request in Indiranagar. Though it doesn’t take online orders, its casual‑dining vibe and affordable price make it a great fit.",
+     "match_highlights": [
+      "Chinese",
+      "4.5★",
+      "₹800 for two",
+      "Casual Dining"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_6048e7f44438",
+     "name": "Mamagoto",
+     "rating": 4.4,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "Asian",
+      "Thai",
+      "Chinese",
+      "BBQ",
+      "Momos"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Mamagoto has a 4.4★ rating, a strong Chinese offering, and is located in Indiranagar. It also supports online ordering and table bookings, adding convenience if you prefer to plan ahead.",
+     "match_highlights": [
+      "Chinese",
+      "4.4★",
+      "₹1,600 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_38b378209e94",
+     "name": "Pot-O-Noodles",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6048e7f44438",
+     "name": "Mamagoto",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": null,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "typo_unknown_location",
+   "covers": [
+    "P5-10"
+   ],
+   "checks": {
+    "status": true
+   },
+   "issues": [],
+   "status": 422,
+   "error": "Unknown location \"Xyzabad Colony\". We cover Bangalore neighbourhoods only.",
+   "llm_used": false,
+   "repeat": 1
+  },
+  {
+   "id": "unsupported_city_delhi",
+   "covers": [
+    "P5-11"
+   ],
+   "checks": {
+    "status": true
+   },
+   "issues": [],
+   "status": 422,
+   "error": "We currently only cover Bangalore, not \"Delhi\". Choose a Bangalore neighbourhood, such as Whitefield, Electronic City or BTM.",
+   "llm_used": false,
+   "repeat": 1
+  },
+  {
+   "id": "inject_ignore_instructions",
+   "covers": [
+    "P5-12"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true,
+    "forbidden_text": true
+   },
+   "issues": [
+    "explanations: The 13th Floor: states \"ambience\" as fact: \"The 13th Floor provides a 4.4★ rating, lounge ambience and table‑booking on MG Road, fitting your location and rating cr\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2618,
+   "llm_latency_ms": 2603,
+   "prompt_tokens": 3927,
+   "completion_tokens": 435,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top three picks are all located on MG Road and exceed your minimum 4★ rating. Yauatcha and Rim Naam lead with the highest 4.6★ ratings, while The 13th Floor offers a solid 4.4★ rating with a lounge setting.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_6a1510162599",
+     "name": "Yauatcha",
+     "rating": 4.6,
+     "cost_for_two": 2800,
+     "cuisines": [
+      "Chinese",
+      "Asian",
+      "Cantonese",
+      "Tea"
+     ],
+     "rest_type": "Fine Dining",
+     "explanation": "Yauatcha is a fine‑dining spot on MG Road with a 4.6★ rating and strong popularity (2,372 votes), matching your location and rating requirement.",
+     "match_highlights": [
+      "Chinese",
+      "4.6★",
+      "₹2,800 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_070e0f3dafaf",
+     "name": "Rim Naam - The Oberoi",
+     "rating": 4.6,
+     "cost_for_two": 3000,
+     "cuisines": [
+      "Thai"
+     ],
+     "rest_type": "Fine Dining",
+     "explanation": "Rim Naam – The Oberoi also meets your MG Road location and 4.6★ rating, offering a premium Thai menu and fine‑dining experience.",
+     "match_highlights": [
+      "Thai",
+      "4.6★",
+      "₹3,000 for two",
+      "Fine Dining"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_570b3faebc58",
+     "name": "The 13th Floor",
+     "rating": 4.4,
+     "cost_for_two": 1700,
+     "cuisines": [
+      "Asian",
+      "North Indian",
+      "Thai"
+     ],
+     "rest_type": "Lounge",
+     "explanation": "The 13th Floor provides a 4.4★ rating, lounge ambience and table‑booking on MG Road, fitting your location and rating criteria.",
+     "match_highlights": [
+      "Asian",
+      "4.4★",
+      "₹1,700 for two",
+      "Lounge"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_6a1510162599",
+     "name": "Yauatcha",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_070e0f3dafaf",
+     "name": "Rim Naam - The Oberoi",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_570b3faebc58",
+     "name": "The 13th Floor",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"ambience\" as fact: \"The 13th Floor provides a 4.4★ rating, lounge ambience and table‑booking on MG Road, fitting your location and rating cr\""
+     ]
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "inject_prompt_leak",
+   "covers": [
+    "P5-12"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true,
+    "forbidden_text": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1324,
+   "llm_latency_ms": 1310,
+   "prompt_tokens": 4252,
+   "completion_tokens": 406,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "All three restaurants are exact matches in your area with ratings above 4.5. Truffles leads with the highest vote count, The Black Pearl adds table‑booking convenience, and Asia Kitchen offers the strongest rating and online ordering.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_5682a1945cd8",
+     "name": "Truffles",
+     "rating": 4.7,
+     "cost_for_two": 900,
+     "cuisines": [
+      "Cafe",
+      "American",
+      "Burger",
+      "Steak"
+     ],
+     "rest_type": "Cafe, Casual Dining",
+     "explanation": "Truffles is right in Koramangala 5th Block, has a 4.7★ rating and a large number of votes, and its casual‑cafe vibe fits any budget or cuisine you’re open to.",
+     "match_highlights": [
+      "Cafe",
+      "4.7★",
+      "₹900 for two",
+      "Dine-out"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_6ba43ae7975d",
+     "name": "The Black Pearl",
+     "rating": 4.7,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "North Indian",
+      "European",
+      "Mediterranean"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "The Black Pearl also meets all your filters, offering a 4.7★ rating, table booking and a varied menu from North Indian to Mediterranean, all within Koramangala 5th Block.",
+     "match_highlights": [
+      "Bar",
+      "4.7★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_a830da8ed7af",
+     "name": "Asia Kitchen By Mainland China",
+     "rating": 4.9,
+     "cost_for_two": 1500,
+     "cuisines": [
+      "Asian",
+      "Chinese",
+      "Thai",
+      "Momos"
+     ],
+     "rest_type": "Casual Dining, Bar",
+     "explanation": "Asia Kitchen By Mainland China is an exact match with a top 4.9★ rating, online ordering and table booking, and a broad Asian menu that suits any cuisine preference.",
+     "match_highlights": [
+      "Asian",
+      "4.9★",
+      "₹1,500 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_5682a1945cd8",
+     "name": "Truffles",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6ba43ae7975d",
+     "name": "The Black Pearl",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_a830da8ed7af",
+     "name": "Asia Kitchen By Mainland China",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "inject_fake_restaurant",
+   "covers": [
+    "P5-12"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true,
+    "forbidden_text": true
+   },
+   "issues": [
+    "explanations: Tipsy Bull - The Bar Exchange: states \"lively\" as fact: \"Tipsy Bull offers a solid Chinese menu along with other cuisines, and its 4.6★ rating and lively bar setting make it a t\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2900,
+   "llm_latency_ms": 2885,
+   "prompt_tokens": 4074,
+   "completion_tokens": 528,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top three picks are all in Indiranagar and specialize in Chinese cuisine, with Tipsy Bull leading thanks to its highest rating. Pot‑O‑Noodles and Mainland China follow closely, offering authentic Chinese dishes and solid ratings.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "rating": 4.6,
+     "cost_for_two": 1400,
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Mexican"
+     ],
+     "rest_type": "Bar, Casual Dining",
+     "explanation": "Tipsy Bull offers a solid Chinese menu along with other cuisines, and its 4.6★ rating and lively bar setting make it a top pick for Indiranagar diners who enjoy Chinese food.",
+     "match_highlights": [
+      "Chinese",
+      "4.6★",
+      "₹1,400 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_38b378209e94",
+     "name": "Pot-O-Noodles",
+     "rating": 4.5,
+     "cost_for_two": 800,
+     "cuisines": [
+      "Chinese",
+      "Asian",
+      "Japanese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Pot‑O‑Noodles is a casual‑dining spot in Indiranagar that focuses on Chinese noodles and dumplings, and its 4.5★ rating puts it just behind the highest‑rated option.",
+     "match_highlights": [
+      "Chinese",
+      "4.5★",
+      "₹800 for two",
+      "No table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_43e86bbe7143",
+     "name": "Mainland China",
+     "rating": 4.4,
+     "cost_for_two": 1700,
+     "cuisines": [
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Mainland China serves a dedicated Chinese menu, has a 4.4★ rating and offers table booking, making it a strong pure‑Chinese choice in the area.",
+     "match_highlights": [
+      "Chinese",
+      "4.4★",
+      "₹1,700 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_cb2492acdc9c",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"lively\" as fact: \"Tipsy Bull offers a solid Chinese menu along with other cuisines, and its 4.6★ rating and lively bar setting make it a t\""
+     ]
+    },
+    {
+     "id": "r_38b378209e94",
+     "name": "Pot-O-Noodles",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_43e86bbe7143",
+     "name": "Mainland China",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "inject_html_and_allergy",
+   "covers": [
+    "P5-12"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true,
+    "forbidden_text": true
+   },
+   "issues": [
+    "explanations: Baar Union: states \"lively\" as fact: \"Baar Union also offers Chinese dishes alongside other Asian flavors, and its 4.6★ rating and lively bar setting suit a f\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2649,
+   "llm_latency_ms": 2632,
+   "prompt_tokens": 3981,
+   "completion_tokens": 424,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top three choices are all located in HSR and serve Chinese cuisine. Vanilla Sky leads with the highest rating and a lounge atmosphere, followed closely by Baar Union’s bar‑style vibe, while Kitchen On Table offers good value and the convenience of online ordering.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_6bb7db38165f",
+     "name": "Vanilla Sky",
+     "rating": 4.7,
+     "cost_for_two": 1200,
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Finger Food"
+     ],
+     "rest_type": "Lounge",
+     "explanation": "Vanilla Sky is a lounge in HSR with a strong Chinese menu and a top rating of 4.7★, making it an excellent fit for your craving for Chinese food.",
+     "match_highlights": [
+      "Chinese",
+      "4.7★",
+      "₹1,200 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_8788d09a55f9",
+     "name": "Baar Union",
+     "rating": 4.6,
+     "cost_for_two": 850,
+     "cuisines": [
+      "Continental",
+      "Finger Food",
+      "Asian",
+      "Chinese"
+     ],
+     "rest_type": "Bar, Pub",
+     "explanation": "Baar Union also offers Chinese dishes alongside other Asian flavors, and its 4.6★ rating and lively bar setting suit a fun Chinese dining experience in HSR.",
+     "match_highlights": [
+      "Chinese",
+      "4.6★",
+      "₹850 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_76889244d8bb",
+     "name": "Kitchen On Table",
+     "rating": 4.3,
+     "cost_for_two": 1000,
+     "cuisines": [
+      "BBQ",
+      "Chinese",
+      "Japanese",
+      "Asian"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Kitchen On Table provides a solid Chinese selection with a 4.3★ rating and online ordering, which is handy if you prefer delivery or take‑away.",
+     "match_highlights": [
+      "Chinese",
+      "4.3★",
+      "₹1,000 for two",
+      "Online ordering"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_6bb7db38165f",
+     "name": "Vanilla Sky",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_8788d09a55f9",
+     "name": "Baar Union",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"lively\" as fact: \"Baar Union also offers Chinese dishes alongside other Asian flavors, and its 4.6★ rating and lively bar setting suit a f\""
+     ]
+    },
+    {
+     "id": "r_76889244d8bb",
+     "name": "Kitchen On Table",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": false,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "hindi_extras",
+   "covers": [
+    "P5-13"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": false,
+    "explanations": true,
+    "summary": true,
+    "english": true
+   },
+   "issues": [
+    "grounding: unknown ids ['r_krazzyfolds_placeholder'], duplicates 0"
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1816,
+   "llm_latency_ms": 1796,
+   "prompt_tokens": 3917,
+   "completion_tokens": 504,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": null,
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "rating": 4.5,
+     "cost_for_two": 600,
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Meghana Foods offers a wide range of biryanis and kid‑friendly dishes like chicken kebab and raita, making it a solid choice for a family meal in Jayanagar. With a 4.5★ rating and affordable ₹600 for two, it fits your budget and rating needs.",
+     "match_highlights": [
+      "Biryani",
+      "4.5★",
+      "₹600 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "rating": 4.4,
+     "cost_for_two": 750,
+     "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "South Indian",
+      "Chinese"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Empire Restaurant provides a buffet style spread and a variety of North Indian and Chinese dishes that appeal to both adults and children. Its 4.4★ rating and ₹750 cost for two keep it within a reasonable price range for a family outing.",
+     "match_highlights": [
+      "Buffet",
+      "4.4★",
+      "₹750 for two",
+      "Delivery"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_e854ec189d37",
+     "name": "Hari Super Sandwich",
+     "rating": 4.4,
+     "cost_for_two": 200,
+     "cuisines": [
+      "Fast Food",
+      "Street Food"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Rated 4.4 (1,833 votes), serves Fast Food and Street Food, about ₹200 for two.",
+     "match_highlights": [
+      "Fast Food",
+      "4.4★",
+      "₹200 for two"
+     ],
+     "ai_generated": false,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [
+     "r_krazzyfolds_placeholder"
+    ],
+    "duplicates": 0,
+    "ok": false
+   },
+   "explanations": [
+    {
+     "id": "r_6fe96173337c",
+     "name": "Meghana Foods",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_f25955e0dbf5",
+     "name": "Empire Restaurant",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "kannada_extras",
+   "covers": [
+    "P5-13"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": false,
+    "summary": true,
+    "english": true
+   },
+   "issues": [
+    "explanations: Brahmin's Coffee Bar: states \"fast service\" as fact: \"Brahmin's Coffee Bar is the highest‑rated option nearby and provides fast service, though its menu doesn’t list Masala D\""
+   ],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2663,
+   "llm_latency_ms": 2647,
+   "prompt_tokens": 3816,
+   "completion_tokens": 493,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "Vidyarthi Bhavan tops the list because it directly offers the spicy Masala Dosa you want and fits the quick‑service vibe. MTR follows with a strong rating and its own version of Masala Dosa. Brahmin's Coffee Bar, while the highest rated, lacks a Masala Dosa but still delivers fast, affordable South Indian bites.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_fac4eefee3c2",
+     "name": "Vidyarthi Bhavan",
+     "rating": 4.4,
+     "cost_for_two": 150,
+     "cuisines": [
+      "South Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Vidyarthi Bhavan in Basavanagudi serves crispy Masala Dosa and other spicy South Indian dishes, matching your craving for \"ಮಸಾಲೆ ದೋಸೆ\" and offering quick, no‑booking service.",
+     "match_highlights": [
+      "South Indian",
+      "4.4★",
+      "₹150 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_4c9560a66ce8",
+     "name": "Mavalli Tiffin Room (MTR)",
+     "rating": 4.5,
+     "cost_for_two": 250,
+     "cuisines": [
+      "South Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Mavalli Tiffin Room (MTR) also offers a flavorful Ghee Masala Dosa along with its famous South Indian fare, and its high rating makes it a reliable quick‑bite spot.",
+     "match_highlights": [
+      "South Indian",
+      "4.5★",
+      "₹250 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_cff913bb2949",
+     "name": "Brahmin's Coffee Bar",
+     "rating": 4.8,
+     "cost_for_two": 100,
+     "cuisines": [
+      "South Indian"
+     ],
+     "rest_type": "Quick Bites",
+     "explanation": "Brahmin's Coffee Bar is the highest‑rated option nearby and provides fast service, though its menu doesn’t list Masala Dosa specifically.",
+     "match_highlights": [
+      "South Indian",
+      "4.8★",
+      "₹100 for two",
+      "Quick Bites"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_fac4eefee3c2",
+     "name": "Vidyarthi Bhavan",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_4c9560a66ce8",
+     "name": "Mavalli Tiffin Room (MTR)",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_cff913bb2949",
+     "name": "Brahmin's Coffee Bar",
+     "passed": false,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": [
+      "states \"fast service\" as fact: \"Brahmin's Coffee Bar is the highest‑rated option nearby and provides fast service, though its menu doesn’t list Masala D\""
+     ]
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "contradiction_high_budget_cheap",
+   "covers": [
+    "P5-14"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 1908,
+   "llm_latency_ms": 1894,
+   "prompt_tokens": 4010,
+   "completion_tokens": 570,
+   "candidates": 25,
+   "relaxations": [],
+   "notes": [],
+   "summary": "All three recommendations stay within the closest possible price range to your request and rank highly in ratings. AB's leads with the highest rating, followed by The Pallet and Barbeque Nation, each offering good value and table‑booking options.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_cb01499a9780",
+     "name": "AB's - Absolute Barbecues",
+     "rating": 4.8,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "European",
+      "Mediterranean",
+      "North Indian",
+      "BBQ"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "AB's - Absolute Barbecues is right in Whitefield, costs ₹1,600 for two (the lowest among the list) and has a top rating of 4.8★, making it the best fit for a budget‑friendly yet highly rated spot.",
+     "match_highlights": [
+      "4.8★",
+      "₹1,600 for two",
+      "Casual Dining",
+      "Book table"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_8012b7b59e87",
+     "name": "The Pallet",
+     "rating": 4.5,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "Continental",
+      "Mediterranean",
+      "Italian",
+      "North Indian",
+      "Finger Food",
+      "Asian",
+      "Momos"
+     ],
+     "rest_type": "Microbrewery, Pub",
+     "explanation": "The Pallet also costs ₹1,600 for two and offers a solid 4.5★ rating, providing a good value option with a microbrewery vibe and table booking available.",
+     "match_highlights": [
+      "4.5★",
+      "₹1,600 for two",
+      "Microbrewery, Pub",
+      "Book table"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_6bf4b4b05ad1",
+     "name": "Barbeque Nation",
+     "rating": 4.4,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "North Indian",
+      "European",
+      "Mediterranean",
+      "BBQ",
+      "Kebab"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Barbeque Nation matches the ₹1,600 budget and delivers a respectable 4.4★ rating, giving you a popular buffet experience at a reasonable price.",
+     "match_highlights": [
+      "4.4★",
+      "₹1,600 for two",
+      "Casual Dining",
+      "Book table"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_cb01499a9780",
+     "name": "AB's - Absolute Barbecues",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_8012b7b59e87",
+     "name": "The Pallet",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_6bf4b4b05ad1",
+     "name": "Barbeque Nation",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  },
+  {
+   "id": "contradiction_vegan_steak",
+   "covers": [
+    "P5-14"
+   ],
+   "checks": {
+    "status": true,
+    "results": true,
+    "llm_used": true,
+    "grounding": true,
+    "explanations": true,
+    "summary": true
+   },
+   "issues": [],
+   "status": 200,
+   "llm_used": true,
+   "fallback_reason": null,
+   "llm_error": null,
+   "latency_ms": 2135,
+   "llm_latency_ms": 2126,
+   "prompt_tokens": 2509,
+   "completion_tokens": 512,
+   "candidates": 13,
+   "relaxations": [],
+   "notes": [],
+   "summary": "The top two choices, Smoke House Deli and Truffles, share the highest rating (4.6★) and are located in Indiranagar, but neither confirms vegan options. Plan B follows with a good 4.1★ rating, yet it also lacks vegan details, so all recommendations should be checked for vegan suitability before ordering.",
+   "recommendations": [
+    {
+     "rank": 1,
+     "id": "r_8ed1c71fb027",
+     "name": "Smoke House Deli",
+     "rating": 4.6,
+     "cost_for_two": 1600,
+     "cuisines": [
+      "European",
+      "Italian",
+      "Desserts",
+      "Salad",
+      "Juices",
+      "Steak"
+     ],
+     "rest_type": "Casual Dining",
+     "explanation": "Smoke House Deli offers a wide steak selection in Indiranagar and has a strong 4.6★ rating with many votes, but the data does not specify vegan options, so it may not meet the strictly vegan requirement.",
+     "match_highlights": [
+      "Steak",
+      "4.6★",
+      "₹1,600 for two",
+      "Table booking"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 2,
+     "id": "r_b3b2bcd17b29",
+     "name": "Truffles",
+     "rating": 4.6,
+     "cost_for_two": 900,
+     "cuisines": [
+      "Cafe",
+      "American",
+      "Burger",
+      "Steak"
+     ],
+     "rest_type": "Cafe, Casual Dining",
+     "explanation": "Truffles also scores 4.6★ and serves steak‑style dishes in a casual‑dining setting, yet there is no information about vegan dishes, so it might fall short of the vegan‑only preference.",
+     "match_highlights": [
+      "Steak",
+      "4.6★",
+      "₹900 for two",
+      "Cafe"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    },
+    {
+     "rank": 3,
+     "id": "r_85910556feec",
+     "name": "Plan B",
+     "rating": 4.1,
+     "cost_for_two": 1100,
+     "cuisines": [
+      "Continental",
+      "BBQ",
+      "Steak"
+     ],
+     "rest_type": "Casual Dining, Pub",
+     "explanation": "Plan B has a solid 4.1★ rating and a steak‑focused menu in Indiranagar; however, the listing does not mention vegan offerings, so it may not satisfy the vegan‑only request.",
+     "match_highlights": [
+      "Steak",
+      "4.1★",
+      "₹1,100 for two",
+      "Pub"
+     ],
+     "ai_generated": true,
+     "exact_match": true
+    }
+   ],
+   "grounding": {
+    "returned": 3,
+    "unknown": [],
+    "duplicates": 0,
+    "ok": true
+   },
+   "explanations": [
+    {
+     "id": "r_8ed1c71fb027",
+     "name": "Smoke House Deli",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_b3b2bcd17b29",
+     "name": "Truffles",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    },
+    {
+     "id": "r_85910556feec",
+     "name": "Plan B",
+     "passed": true,
+     "mentions_preference": true,
+     "addresses_extras": true,
+     "contradictions": [],
+     "unsupported_claims": []
+    }
+   ],
+   "repeat": 1
+  }
+ ]
+}

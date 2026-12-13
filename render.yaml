@@ -1,0 +1,43 @@
+# Render Blueprint: deploys the API and the UI as two web services from the same Dockerfile.
+# In Render: New > Blueprint > pick this repository. Render asks for the values marked
+# `sync: false` (they are never stored in this file). See README "Deploy".
+services:
+  - type: web
+    name: restaurant-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    # Works whether Render replaces the image's CMD or its whole command.
+    dockerCommand: sh /srv/docker/start.sh api
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      # The UI calls the API from its server, not from the browser, so the UI's
+      # address is only needed here if a browser app calls the API directly.
+      - key: CORS_ORIGINS
+        value: http://localhost:8501
+      - key: LOG_FORMAT
+        value: json
+
+  - type: web
+    name: restaurant-ui
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    dockerCommand: sh /srv/docker/start.sh ui
+    healthCheckPath: /_stcore/health
+    envVars:
+      # The API's public URL, e.g. https://restaurant-api-xxxx.onrender.com
+      # (shown on the API service's page after its first deploy).
+      - key: API_URL
+        sync: false
+      # Free instances sleep when idle; the first request after that can take ~1 min.
+      - key: UI_REQUEST_TIMEOUT_S
+        value: "90"
+      - key: META_TIMEOUT_S
+        value: "60"

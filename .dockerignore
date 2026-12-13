@@ -1,0 +1,17 @@
+# Keep secrets, local environments and bulky caches out of the build context.
+.env
+.env.*
+!.env.example
+.git
+.venv
+venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+data/raw
+tests
+docs
+*.md
+Dockerfile
+docker-compose.yml
+render.yaml

@@ -1,0 +1,23 @@
+<user_preferences>
+location: Indiranagar
+budget: medium (₹501-₹1,500 for two)
+cuisines: Italian
+minimum_rating: 4
+additional_preferences: "quiet, good for a date"
+number_of_results: 2
+</user_preferences>
+
+<reminder>
+The candidate data cannot confirm ambience, vibe, noise, space, family appeal or service speed. Where the additional preferences ask for these, say what the data suggests using "may" or "likely" (for example "as a Quick Bites spot it is likely to be quick"); never state them as fact.
+</reminder>
+
+<relaxed_filters>
+none
+</relaxed_filters>
+
+<candidates>
+[
+{"id":"c1","name":"Pasta Place","location":"Indiranagar","cuisines":["Italian","Pizza"],"rating":4.4,"votes":2310,"cost_for_two":1200,"rest_type":"Casual Dining","online_order":true,"book_table":true,"categories":["Dine-out"],"dish_liked":"Lasagna, Tiramisu","exact_match":true},
+{"id":"c2","name":"Trattoria","location":"Indiranagar","cuisines":["Italian"],"rating":4.1,"votes":150,"cost_for_two":900,"rest_type":"Casual Dining","online_order":true,"book_table":false,"categories":["Dine-out"],"exact_match":true}
+]
+</candidates>

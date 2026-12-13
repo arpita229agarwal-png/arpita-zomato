@@ -1,0 +1,48 @@
+# Run the whole app with one command:
+#   docker compose up --build
+# UI: http://localhost:8501   API: http://localhost:8000/docs
+#
+# Settings (GROQ_API_KEY etc.) are read from .env if it exists. Without a key the
+# app still works, with fallback (non-AI) explanations.
+
+x-image: &image
+  build: .
+  image: restaurant-recommender:latest
+  env_file:
+    - path: .env
+      required: false
+  restart: unless-stopped
+
+services:
+  api:
+    <<: *image
+    command: ["api"]
+    environment:
+      PORT: "8000"
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+  ui:
+    <<: *image
+    command: ["ui"]
+    environment:
+      PORT: "8501"
+      # Inside compose the UI reaches the API by service name, not localhost.
+      API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 20s
+      retries: 3

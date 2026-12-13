@@ -1,0 +1,12 @@
+# What the API and the UI need at run time (used by the Docker image).
+# requirements.txt adds the dataset builder (datasets) and test tools.
+pandas>=2.2
+pyarrow>=17.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.8
+pydantic-settings>=2.4
+groq>=1.0
+streamlit>=1.38
+httpx>=0.27
+rapidfuzz>=3.9

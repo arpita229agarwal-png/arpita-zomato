@@ -1,0 +1,9 @@
+# Runtime (API + UI)
+-r requirements-runtime.txt
+
+# Dataset builder (python -m ingestion.build_dataset)
+datasets>=3.0
+
+# Dev / test (pyyaml: LLM eval cases)
+pytest>=8.3
+pyyaml>=6.0
