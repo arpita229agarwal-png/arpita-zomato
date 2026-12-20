@@ -33,9 +33,10 @@ def md_escape(text: Any) -> str:
     return _MD_SPECIAL.sub(r"\\\1", " ".join(str(text).split()))
 
 
-def badge(label: str, color: str = "gray") -> str:
-    """Streamlit markdown badge with a literal label."""
-    return f":{color}-badge[{md_escape(label)}]"
+def badge(label: str, color: str = "gray", icon: str | None = None) -> str:
+    """Streamlit markdown badge with a literal label and an optional Material icon name."""
+    prefix = f":material/{icon}: " if icon else ""
+    return f":{color}-badge[{prefix}{md_escape(label)}]"
 
 
 def format_rupees(amount: Any) -> str:

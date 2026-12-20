@@ -36,6 +36,7 @@ FROM base AS runtime
 RUN useradd --create-home --uid 10001 appuser
 COPY app ./app
 COPY ui ./ui
+COPY .streamlit ./.streamlit
 COPY scripts ./scripts
 COPY docker/start.sh ./docker/start.sh
 # Strip Windows line endings in case the repo was checked out with CRLF.

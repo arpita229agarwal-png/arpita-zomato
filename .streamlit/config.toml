@@ -1,0 +1,42 @@
+# "Dine AI" light theme, from docs/stitch_dine_ai_restaurant_recommender (1)/code.html.
+[theme]
+base = "light"
+primaryColor = "#C82333"            # tomato red
+backgroundColor = "#FAF7F2"         # warm cream page
+secondaryBackgroundColor = "#F1ECE4" # raised surfaces, inputs
+textColor = "#1C1917"
+borderColor = "#DDD5CA"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+linkColor = "#C82333"
+
+# Status colours used by badges and banners.
+redColor = "#C82333"
+redBackgroundColor = "#FDE8EA"
+redTextColor = "#9B1C28"
+orangeColor = "#B45309"
+orangeBackgroundColor = "#FEF3C7"
+orangeTextColor = "#78350F"
+yellowColor = "#B45309"
+yellowBackgroundColor = "#FEF3C7"
+yellowTextColor = "#78350F"
+greenColor = "#15803D"
+greenBackgroundColor = "#DCFCE7"
+greenTextColor = "#14532D"
+violetColor = "#6D28D9"
+violetBackgroundColor = "#EDE9FE"
+violetTextColor = "#4C1D95"
+blueColor = "#0369A1"
+blueBackgroundColor = "#E0F2FE"
+blueTextColor = "#075985"
+grayColor = "#6B655E"
+grayBackgroundColor = "#F1ECE4"
+grayTextColor = "#57534E"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1ECE4"

@@ -208,7 +208,7 @@ Schemas, prompts, LLM service, recommendation service, tests. Response models (`
 - **Free-text `extras` is not logged**, only whether it was given (§10.3).
 - **The UI only talks to the API** (`ui/api_client.py`, configured by `API_URL`), so the two can be deployed separately. "Anywhere in Bangalore" is the first location option and sends the city name.
 - **All displayed text is markdown-escaped**: restaurant names, LLM explanations and notes that echo user input. This stops `*`, `_` and `$` (which Streamlit renders as maths) from being interpreted, and HTML is never enabled.
-- **Preferences are in a sidebar form**, so nothing is sent until "Find restaurants" is pressed. Old results are cleared when a new search starts.
+- **Preferences are in a sidebar form**, so nothing is sent until "Get recommendations" is pressed. Old results are cleared when a new search starts.
 
 ### Deliverables
 Running API with OpenAPI docs at `/docs`; Streamlit UI.

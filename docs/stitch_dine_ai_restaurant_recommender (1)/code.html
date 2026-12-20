@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dine AI — States &amp; Edge Cases</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0F0F12',
+        'surface': '#18181D',
+        'on-surface': '#F4F4F5',
+        'surface-raised': '#22222A',
+        'on-surface-raised': '#F4F4F5',
+        'border': '#2E2E36',
+        'tomato-red': '#E23744',
+        'on-tomato-red': '#0B0B0C',
+        'tomato-red-hover': '#CC2B38',
+        'tomato-red-container': '#3B1217',
+        'on-tomato-red-container': '#FFB3B1',
+        'amber': '#F5A524',
+        'amber-container': '#332208',
+        'on-amber-container': '#FFDDB5',
+        'success': '#22C55E',
+        'success-container': '#0D2B18',
+        'on-success-container': '#86EFAC',
+        'violet': '#8B5CF6',
+        'violet-container': '#241744',
+        'on-violet-container': '#D0BCFF',
+        'info': '#38BDF8',
+        'info-container': '#0E2433',
+        'on-info-container': '#BAE6FD',
+        'text-primary': '#F4F4F5',
+        'text-secondary': '#A1A1AA',
+        'text-muted': '#85858E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'control': '8px',
+        'card': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    Object.assign(globalThis.tailwind.config.theme.extend.colors, {
+      'background': '#FAF7F2',
+      'surface': '#FFFFFF',
+      'on-surface': '#1C1917',
+      'surface-raised': '#F1ECE4',
+      'on-surface-raised': '#1C1917',
+      'border': '#DDD5CA',
+      'tomato-red': '#C82333',
+      'on-tomato-red': '#FFFFFF',
+      'tomato-red-hover': '#A91B29',
+      'tomato-red-container': '#FDE8EA',
+      'on-tomato-red-container': '#9B1C28',
+      'amber': '#B45309',
+      'amber-container': '#FEF3C7',
+      'on-amber-container': '#78350F',
+      'success': '#15803D',
+      'success-container': '#DCFCE7',
+      'on-success-container': '#14532D',
+      'violet': '#6D28D9',
+      'violet-container': '#EDE9FE',
+      'on-violet-container': '#4C1D95',
+      'text-primary': '#1C1917',
+      'text-secondary': '#57534E',
+      'text-muted': '#6B655E',
+    });
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-text-primary font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Nav -->
+  <header class="w-full border-b border-border/80 bg-background">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../search/Search.html" class="inline-flex items-center gap-2.5 text-text-primary rounded-control">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-control bg-tomato-red-container border border-tomato-red/40 text-on-tomato-red-container" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M18 3l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z"></path><path d="M18 14v8"></path>
+          </svg>
+        </span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">Dine AI</span>
+      </a>
+
+      <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-control bg-surface-raised border border-border text-text-secondary">
+        <svg class="w-3.5 h-3.5 text-tomato-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span data-design-text-token="label-md" class="text-label-md text-text-primary">Bangalore</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-10 flex flex-col gap-10">
+
+    <header class="flex flex-col gap-1">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">System &amp; feedback states</h1>
+      <p data-design-text-token="body-md" class="text-body-md text-text-secondary">Loading, empty results, inline validation, AI fallback, and service error recovery.</p>
+    </header>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+      <!-- 1. Loading State -->
+      <section class="flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary">1. Loading</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary flex items-center gap-2">
+            <svg class="w-4 h-4 text-violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path></svg>
+            Our AI is tasting the options…
+          </p>
+        </div>
+
+        <div data-component-id="skeleton-card" data-component-type="skeleton" data-component-variant="card" aria-busy="true" aria-label="Loading restaurant card" class="bg-surface border border-border rounded-card p-6 animate-pulse">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <div class="flex items-start gap-4 flex-1">
+              <div aria-hidden="true" class="w-10 h-10 rounded-control bg-surface-raised shrink-0"></div>
+              <div class="flex-1 flex flex-col gap-2">
+                <div aria-hidden="true" class="h-5 w-44 rounded-sm bg-surface-raised"></div>
+                <div aria-hidden="true" class="h-3.5 w-60 rounded-sm bg-surface-raised"></div>
+              </div>
+            </div>
+            <div aria-hidden="true" class="h-6 w-24 rounded-full bg-surface-raised"></div>
+          </div>
+          <div class="md:pl-14 flex flex-col gap-2.5">
+            <div aria-hidden="true" class="h-3.5 w-full rounded-sm bg-surface-raised"></div>
+            <div aria-hidden="true" class="h-3.5 w-4/5 rounded-sm bg-surface-raised"></div>
+          </div>
+        </div>
+
+        <div data-component-id="skeleton-card" data-component-type="skeleton" data-component-variant="card" aria-busy="true" aria-label="Loading restaurant card" class="bg-surface border border-border rounded-card p-6 animate-pulse">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <div class="flex items-start gap-4 flex-1">
+              <div aria-hidden="true" class="w-10 h-10 rounded-control bg-surface-raised shrink-0"></div>
+              <div class="flex-1 flex flex-col gap-2">
+                <div aria-hidden="true" class="h-5 w-36 rounded-sm bg-surface-raised"></div>
+                <div aria-hidden="true" class="h-3.5 w-52 rounded-sm bg-surface-raised"></div>
+              </div>
+            </div>
+            <div aria-hidden="true" class="h-6 w-24 rounded-full bg-surface-raised"></div>
+          </div>
+          <div class="md:pl-14 flex flex-col gap-2.5">
+            <div aria-hidden="true" class="h-3.5 w-11/12 rounded-sm bg-surface-raised"></div>
+            <div aria-hidden="true" class="h-3.5 w-3/4 rounded-sm bg-surface-raised"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Empty State -->
+      <section class="flex flex-col gap-4">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary">2. Empty results</h2>
+        <div class="bg-surface border border-border rounded-card p-8 flex flex-col items-center text-center gap-4 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+          <!-- Minimalist empty plate illustration -->
+          <svg class="w-24 h-24 text-text-muted" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="48" cy="48" r="34" class="text-border"></circle>
+            <circle cx="48" cy="48" r="24" class="text-text-muted"></circle>
+            <path d="M22 28v16c0 2.5 2 4.5 4.5 4.5h1c2.5 0 4.5-2 4.5-4.5V28" class="text-text-secondary"></path>
+            <path d="M27 28v40" class="text-text-secondary"></path>
+            <path d="M70 28c-3.5 0-6 4-6 11s2.5 8 6 8v21" class="text-tomato-red"></path>
+          </svg>
+          <div class="flex flex-col gap-1 max-w-sm">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">No restaurants match all your filters</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-text-secondary">Try loosening one constraint to bring more Bangalore spots into view.</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="px-4 py-2.5 rounded-control bg-surface-raised border border-border text-text-primary hover:border-text-muted text-label-lg transition-colors duration-state-change">
+              Lower minimum rating
+            </button>
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="px-4 py-2.5 rounded-control bg-surface-raised border border-border text-text-primary hover:border-text-muted text-label-lg transition-colors duration-state-change">
+              Widen budget
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Validation Error -->
+      <section class="flex flex-col gap-4">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary">3. Validation error</h2>
+        <div class="bg-surface border border-border rounded-card p-6 flex flex-col gap-3 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="text-label-md text-text-primary">Location</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="absolute left-3.5 text-on-tomato-red-container flex items-center">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </span>
+              <input type="text" value="Delhi" aria-invalid="true" class="w-full pl-10 pr-3.5 py-2.5 rounded-control bg-surface-raised border border-tomato-red text-text-primary text-body-md focus:outline-none focus:ring-1 focus:ring-tomato-red">
+            </div>
+          </label>
+          <p role="alert" data-design-text-token="body-sm" class="text-body-sm text-on-tomato-red-container">
+            We only cover Bangalore, not &#34;Delhi&#34;. Try Indiranagar, Koramangala or HSR.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span data-design-text-token="label-sm" class="text-label-sm text-text-muted">Did you mean:</span>
+            <button type="button" class="px-3 py-1 rounded-control bg-surface-raised border border-border text-label-md text-text-primary hover:border-tomato-red transition-colors duration-state-change">Indiranagar</button>
+            <button type="button" class="px-3 py-1 rounded-control bg-surface-raised border border-border text-label-md text-text-primary hover:border-tomato-red transition-colors duration-state-change">Koramangala</button>
+            <button type="button" class="px-3 py-1 rounded-control bg-surface-raised border border-border text-label-md text-text-primary hover:border-tomato-red transition-colors duration-state-change">HSR</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. AI Unavailable -->
+      <section class="flex flex-col gap-4">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary">4. AI unavailable</h2>
+        <div class="flex flex-col gap-4">
+          <div role="region" aria-label="AI unavailable notice" data-component-id="banner-warning" data-component-type="banner" data-component-variant="warning" class="flex items-center gap-3 px-4 py-3 rounded-control bg-amber-container border border-amber/30 text-on-amber-container">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>
+            <p data-design-text-token="body-md" class="text-body-md">AI ranking is unavailable right now. Showing best matches by rating.</p>
+          </div>
+
+          <article class="bg-surface border border-border rounded-card p-5 shadow-[0_8px_24px_rgba(0,0,0,0.35)] flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-control bg-tomato-red text-on-tomato-red font-headline text-title-md shrink-0 tabular-nums">#1</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary">Truffles</h3>
+                  <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Cafe · Koramangala 5th Block</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container text-label-sm">Exact match</span>
+            </div>
+            <div class="p-3 rounded-control bg-surface-raised/60 border border-border/80 flex flex-col gap-1.5">
+              <div class="flex items-center gap-2">
+                <span class="text-label-md text-text-primary">Why it fits</span>
+                <span class="inline-flex items-center px-2 py-0.5 rounded-control bg-surface border border-border text-text-secondary text-label-sm">Standard</span>
+              </div>
+              <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">
+                Top-rated match in Koramangala (4.6 ★ from 8,420 votes) within your ₹500–1,500 budget.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 5. Service Error (Centered Card) -->
+    <section class="flex flex-col gap-4 items-center pt-2">
+      <h2 data-design-text-token="title-md" class="font-headline text-title-md text-text-primary self-start">5. Service error</h2>
+      <div class="w-full max-w-md bg-surface border border-border rounded-card p-8 flex flex-col items-center text-center gap-4 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-tomato-red-container text-on-tomato-red-container" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg>
+        </span>
+        <div class="flex flex-col gap-1">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">Couldn&#39;t load recommendations</h3>
+          <p data-design-text-token="body-md" class="text-body-md text-text-secondary">Our kitchen server took too long to respond. Give it another try.</p>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-control bg-tomato-red text-on-tomato-red hover:bg-tomato-red-hover hover:shadow-[0_0_20px_rgba(226,55,68,0.35)] text-label-lg transition-all duration-state-change">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path></svg>
+          <span>Retry</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+</body></html>
